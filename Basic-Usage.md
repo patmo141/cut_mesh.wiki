@@ -3,7 +3,7 @@ Notice that the object is highlighted in orange
 
 ![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/selected_active_object.png)
 # Run Polytrim from the Spacebar Menu
-
+![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/space_bar_menu.png)
 # Leftclick to add cut points.
 
 Simply left click on the model to add in nodes of the cut line.
