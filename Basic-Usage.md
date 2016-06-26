@@ -1,3 +1,5 @@
+[Video Demo](https://youtu.be/T23udYnATgQ)
+
 # Select a Mesh object in Object Mode
 Notice that the object is highlighted in orange
 
