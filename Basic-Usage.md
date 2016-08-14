@@ -26,7 +26,8 @@ Simply left click on the model to add in nodes of the cut line.
 # Press 'D' to calculate the cut on BMesh (mandatory step)
 ![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/press_D.png)
 
-# The final step offers several options for how the cut is completed
+# The final step offers several options for how the cut is completed.  These shortcuts attempt to match the default Blender keymaps for mesh operations.
+* 'K' - Cuts the region, adding geometry into the original mesh, like the regular blender knife tool
 * 'Shift + D' - Duplicates the region, leaving original mesh in tact
 * 'X'   - Deletes the region, altering the original mesh and leaving a hole
 * 'P'   - Separates the region into a new obeject, leaving a hole in original mesh
