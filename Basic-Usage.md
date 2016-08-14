@@ -25,5 +25,11 @@ Simply left click on the model to add in nodes of the cut line.
 
 # Press 'D' to calculate the cut on BMesh (mandatory step)
 ![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/press_D.png)
-# Press 'E' to execute the cut and exit the operator
+
+# The final step offers several options for how the cut is completed
+'Shift + D' - Duplicates the region, leaving original mesh in tact
+'X'   - Deletes the region, altering the original mesh and leaving a hole
+'P'   - Separates the region into a new obeject, leaving a hole in original mesh
+'Y'   - Splits the region, altering the mesh, but leaves it as part of the original object
+
 ![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/final_result.png)
