@@ -27,9 +27,9 @@ Simply left click on the model to add in nodes of the cut line.
 ![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/press_D.png)
 
 # The final step offers several options for how the cut is completed
-'Shift + D' - Duplicates the region, leaving original mesh in tact
-'X'   - Deletes the region, altering the original mesh and leaving a hole
-'P'   - Separates the region into a new obeject, leaving a hole in original mesh
-'Y'   - Splits the region, altering the mesh, but leaves it as part of the original object
+* 'Shift + D' - Duplicates the region, leaving original mesh in tact
+* 'X'   - Deletes the region, altering the original mesh and leaving a hole
+* 'P'   - Separates the region into a new obeject, leaving a hole in original mesh
+* 'Y'   - Splits the region, altering the mesh, but leaves it as part of the original object
 
 ![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/final_result.png)
