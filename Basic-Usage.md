@@ -19,12 +19,10 @@ Simply left click on the model to add in nodes of the cut line.
 # Press 'C' to preivew the cut (mandatory step)
 ![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/cut_preview.png)
 
-# Press 'S' then 'Left-click' to place a seed point
+# Press 'S' then 'Left-click' to place a seed point.
+This defines which side of the cut line the following actions will affect
 ![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/seed_placement.png)
 
-
-# Press 'D' to calculate the cut on BMesh (mandatory step)
-![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/press_D.png)
 
 # The final step offers several options for how the cut is completed.  These shortcuts attempt to match the default Blender keymaps for mesh operations.
 * 'K' - Cuts the region, adding geometry into the original mesh, like the regular blender knife tool
