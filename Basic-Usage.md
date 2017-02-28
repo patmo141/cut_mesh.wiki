@@ -16,20 +16,22 @@ Left click on the model to add in nodes of the cut line.
 # Left-click the last node to close the loop
 ![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/toggle_cyclic.png)
 
-# Cut across open(non-manifold) mesh (slice/trim/carve)
-1.  The cut must start on a non manifold edge
-2.  The cut must end on anon manifold edge
-3.  Better to MOVE endpoints than delete them (it sometimes causes errors
+# Slice/Trim/Carve  across a mesh
+1.  The cut must start on a non manifold edge (green dot will appear with hover)
+2.  The cut must end on anon manifold edge (green dot will appear with hover)
+3.  Better to MOVE endpoints than delete them (it sometimes causes errors)
 ![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/mesh_open_cut.gif)
 
 # Cut within mesh surface (hole)
 1.  The cut most start within the mesh (A slice can not be converted to a hole)
-2.  The cut must be a closed loop
+2.  The cut must be a closed loop (left click on last point)
 3.  Once the loop is closed, it can not be "opened"
 ![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/mesh_closed_cut.gif)
 
 # Press 'C' to preview the cut (mandatory step)
+1.  Press 'C,'  the cut will turn green, might turn red if some segments have failures
 ![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/cut_preview.png)
+
 
 # Press 'S' then 'Left-click' to place a seed point.
 This defines which side of the cut line the following actions will affect.  The addon will also do some pre-calculation at this step so it may take a few seconds.
