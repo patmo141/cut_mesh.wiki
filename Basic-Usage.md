@@ -30,6 +30,8 @@ This defines which side of the cut line the following actions will affect
 # The final step offers several options for how the cut is completed.  These shortcuts attempt to match the default Blender keymaps for mesh operations.
 * 'K' - Cuts the region, adding geometry into the original mesh, like the regular blender knife tool
 * 'Shift + D' - Duplicates the region, leaving original mesh in tact
+![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/shift_d_duplicate.gif)
+
 * 'X'   - Deletes the region, altering the original mesh and leaving a hole
 ![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/delete_x.gif)
 
@@ -38,4 +40,4 @@ This defines which side of the cut line the following actions will affect
 
 * 'Y'   - Splits the region, altering the mesh, but leaves it as part of the original object
 
-![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/final_result.png)
+
