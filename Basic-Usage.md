@@ -11,8 +11,7 @@ Notice that the object is highlighted in orange
 Left click on the model to add in nodes of the cut line.
 
 ![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/draw_points.png)![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/draw_points_2.png)
-# Left-click and drag to sketch a cut line
-![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/sketch.png)
+
 # Left-click the last node to close the loop
 ![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/toggle_cyclic.png)
 
@@ -31,7 +30,6 @@ Left click on the model to add in nodes of the cut line.
 # Press 'C' to preview the cut (mandatory step)
 1.  Press 'C,'  the cut will turn green, might turn red if some segments have failures
 ![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/cut_preview.png)
-
 
 # Press 'S' then 'Left-click' to place a seed point.
 This defines which side of the cut line the following actions will affect.  The addon will also do some pre-calculation at this step so it may take a few seconds.
