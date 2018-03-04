@@ -3,9 +3,9 @@
 # Select a Mesh object in Object Mode
 Notice that the object is highlighted in orange
 
-![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/selected_active_object.png)
+
 # Run Polytrim from the Spacebar Menu
-![](https://dl.dropboxusercontent.com/u/2586482/cut%20mesh%20documentation/space_bar_menu.png)
+[[https://github.com/patmo141/cut_mesh/blob/master/images/space_bar_menu.png|alt=Space Bar Menu]]
 # Leftclick to add cut points.
 
 Left click on the model to add in nodes of the cut line.
