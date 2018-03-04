@@ -4,5 +4,5 @@ Welcome to the cut_mesh wiki!  This project is definitely in Alpha status, howev
 # About
 This addon is used to trim/cut shapes and holes into meshes or to segment parts of a mesh into smaller pieces.  It is planned to have duplication and destructive modes.  Here an example on a 1.2million triangle mesh.  This was the threshold of performance for my system, taking about 30sec to 1min30seconds to complete the cutting process.
 
-![](https://www.dropbox.com/s/wfg4yb73l6tuk3a/demo.png?dl=0)
 
+[[https://github.com/patmo141/cut_mesh/blob/master/images/demo.png|alt=Demo]]
