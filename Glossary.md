@@ -22,6 +22,8 @@ Terms and data structures that will help the developers and users of cut_mesh.
 
 **face_chain -** face objects
 
+**face_changes -** A list of point indexes. The indexes are only of input points that lie on a new face compared to the point before them.
+
 
 
 
