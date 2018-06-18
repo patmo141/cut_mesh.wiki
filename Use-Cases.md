@@ -1,4 +1,4 @@
-Carving parts of mesh that hare not well handled by plane or projection cutting
+Carving parts of mesh that are not well handled by plane or projection cutting
 
 Trimming Away Mesh Over-Scan (Mesh Cleanup)
 
