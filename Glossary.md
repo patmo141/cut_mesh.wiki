@@ -10,20 +10,21 @@ Terms and data structures used in cut_mesh to help with identifying issues and u
 
 # Polytrim Data Structures
 
+### PolyLineKnife
+
 **cut_object -**  blender mesh object which is to be cut/trimmed/segmented.  A better terminogy for this might be the “source” object 
 
-**pts -** a list of world locations of input points
-
 **cut_pts -** a list of local locations of input points 
-
-**face_groups -** a dictionary containing information regarding the input points and their associated faces. The indices of faces that have input points on them are the keys. Their values are a list of indices of the input points that lie upon the respective face.
-
-**face _map -** list of indexes of faces. The order is respective of the pts list and normals list.
 
 **face_chain -** face objects
 
 **face_changes -** A list of point indexes. The indexes are only of input points that lie on a new face compared to the point before them.
 
+**face_groups -** a dictionary containing information regarding the input points and their associated faces. The indices of faces that have input points on them are the keys. Their values are a list of indices of the input points that lie upon the respective face.
+
+**face_map -** list of indexes of faces. The order is respective of the pts list and normals list.
+
+**pts -** a list of world locations of input points
 
 
 
