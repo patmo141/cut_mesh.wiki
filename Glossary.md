@@ -1,4 +1,4 @@
-Terms and data structures that will help the developers and users of cut_mesh.
+Terms and data structures used in cut_mesh to help with identifying issues and understanding the code.
 
 # Terms
 
