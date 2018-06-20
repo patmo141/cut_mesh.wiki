@@ -24,6 +24,8 @@ Terms and data structures used in cut_mesh to help with identifying issues and u
 
 **face_map -** list of indexes of faces. The order is respective of the pts list and normals list.
 
+**new_cos -** list of coordinates where mesh edges intersect with trim line
+
 **pts -** a list of world locations of input points
 
 
