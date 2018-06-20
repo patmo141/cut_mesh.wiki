@@ -16,7 +16,7 @@ Terms and data structures used in cut_mesh to help with identifying issues and u
 
 **cut_pts -** a list of local locations of input points 
 
-**face_chain -** face objects
+**face_chain -** face objects that touch the trim line
 
 **face_changes -** A list of point indexes. The indexes are only of input points that lie on a new face compared to the point before them.
 
