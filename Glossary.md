@@ -14,8 +14,6 @@ Terms and data structures used in cut_mesh to help with identifying issues and u
 
 **cut_object -**  blender mesh object which is to be cut/trimmed/segmented.  A better terminogy for this might be the “source” object 
 
-**cut_pts -** a list of local locations of input points 
-
 **ed_map -** a list of edge objects that the trim line passes through
 
 **face_chain -** face objects that touch the trim line
@@ -24,11 +22,9 @@ Terms and data structures used in cut_mesh to help with identifying issues and u
 
 **face_groups -** a dictionary containing information regarding the input points and their associated faces. The indices of faces that have input points on them are the keys. Their values are a list of indices of the input points that lie upon the respective face.
 
-**face_map -** list of indexes of faces. The order is respective of the pts list and normals list.
-
 **new_cos -** list of coordinates where mesh edges intersect with trim line
 
-**pts -** a list of world locations of input points
+**points_data -** list of dictionaries, each dictionary containing information about an input point. The indices of the dictionaries correspond with the input point's ordinal location on the trim line. Each dictionary contains data about the world location, local location, view direction, and face_index.
 
 
 
