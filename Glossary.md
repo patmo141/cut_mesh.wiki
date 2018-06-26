@@ -12,6 +12,8 @@ Terms and data structures used in cut_mesh to help with identifying issues and u
 
 ### PolyLineKnife
 
+**bad_segments -** list of point's indexes where a good path could not be found between the current and next point's index.
+
 **cut_object -**  blender mesh object which is to be cut/trimmed/segmented.  A better terminogy for this might be the “source” object 
 
 **ed_map -** a list of edge objects that the trim line passes through
