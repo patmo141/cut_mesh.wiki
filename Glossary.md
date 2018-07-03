@@ -15,7 +15,7 @@ _A class which manages user placed points on an object to create a poly_line, ad
 
 **bad_segments -** list of point's indexes where a good path could not be found between the current and next point's index.
 
-**cut_object -**  blender mesh object which is to be cut/trimmed/segmented.  A better terminogy for this might be the “source” object 
+**cut_ob -**  blender mesh object which is to be cut/trimmed/segmented.  A better terminogy for this might be the “source” object 
 
 **face_chain -** face objects that touch the trim line
 
